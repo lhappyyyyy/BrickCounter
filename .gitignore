@@ -1,0 +1,20 @@
+# Build
+.build/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
+
+# Superpowers (brainstorm sessions)
+.superpowers/
+
+# Claude
+.claude/

@@ -1,0 +1,20 @@
+[
+  {"id": "milestone_200", "category": "milestone", "name": "日入200俱乐部", "description": "恭喜跨入每日一杯星巴克自由。仅此而已。", "targetValue": 200, "medal": "🥉"},
+  {"id": "milestone_3000_week", "category": "milestone", "name": "周薪3000达成", "description": "一周赚了别人一月房租。然后你想起自己的房租。", "targetValue": 3000, "medal": "🥈"},
+  {"id": "milestone_10000_month", "category": "milestone", "name": "月入过万", "description": "万元户！在北京这意味着……活着。", "targetValue": 10000, "medal": "🥇"},
+  {"id": "milestone_100000", "category": "milestone", "name": "十万搬砖王", "description": "十万块。你为GDP做出了不可忽略的贡献。", "targetValue": 100000, "medal": "💎"},
+  {"id": "streak_3", "category": "streak", "name": "三日不倒", "description": "稳定输出，资本家很欣慰。", "targetValue": 3, "medal": "🥉"},
+  {"id": "streak_5", "category": "streak", "name": "五日战神", "description": "你比机器还稳定。HR已将你标记为高性价比资产。", "targetValue": 5, "medal": "🥈"},
+  {"id": "streak_10", "category": "streak", "name": "连续两周", "description": "铁人。建议体检。", "targetValue": 10, "medal": "🥇"},
+  {"id": "time_8h", "category": "timeWarrior", "name": "全勤标兵", "description": "标准工时达成，你可以走了。真的。", "targetValue": 28800, "medal": "🥉"},
+  {"id": "time_10h", "category": "timeWarrior", "name": "十小时铁人", "description": "多出来的2小时，老板笑了。", "targetValue": 36000, "medal": "🥈"},
+  {"id": "time_12h", "category": "timeWarrior", "name": "996福报", "description": "996福报认证。建议截图发给劳动仲裁。", "targetValue": 43200, "medal": "🥇"},
+  {"id": "night_20", "category": "nightOwl", "name": "夜行者", "description": "月亮不睡你不睡，你是秃头小宝贝。", "targetValue": 20, "medal": "🥉"},
+  {"id": "night_22", "category": "nightOwl", "name": "月光骑士", "description": "深夜的办公室灯光，是资本主义的星星。", "targetValue": 22, "medal": "🥈"},
+  {"id": "night_0", "category": "nightOwl", "name": "午夜搬砖王", "description": "建议截图发给劳动仲裁。", "targetValue": 0, "medal": "🥇"},
+  {"id": "cap_100", "category": "capitalist", "name": "初级韭菜", "description": "老板的咖啡钱有你一份了。", "targetValue": 100, "medal": "🥉"},
+  {"id": "cap_1000", "category": "capitalist", "name": "优质螺丝钉", "description": "你的超时劳动够买老板一把办公椅扶手。", "targetValue": 1000, "medal": "🥈"},
+  {"id": "cap_5000", "category": "capitalist", "name": "高级打工牛马", "description": "老板的车位费，你一个人就包了。感动吗？", "targetValue": 5000, "medal": "🥇"},
+  {"id": "cap_10000", "category": "capitalist", "name": "金牌人矿", "description": "一万块。够老板一顿商务宴请了。他不会请你的。", "targetValue": 10000, "medal": "💎"},
+  {"id": "cap_50000", "category": "capitalist", "name": "超级剩余价值", "description": "马克思在天上看着你，流下了眼泪。", "targetValue": 50000, "medal": "👑"}
+]

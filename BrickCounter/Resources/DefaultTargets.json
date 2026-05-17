@@ -1,0 +1,12 @@
+[
+  {"name": "瑞幸咖啡", "price": 15, "icon": "☕"},
+  {"name": "奶茶", "price": 25, "icon": "🧋"},
+  {"name": "榴莲", "price": 80, "icon": "🍈"},
+  {"name": "车厘子(1斤)", "price": 60, "icon": "🍒"},
+  {"name": "电影票", "price": 45, "icon": "🎬"},
+  {"name": "iPhone 16", "price": 7999, "icon": "📱"},
+  {"name": "Switch 2", "price": 2500, "icon": "🎮"},
+  {"name": "PS5", "price": 3899, "icon": "🕹️"},
+  {"name": "北京地铁月卡", "price": 200, "icon": "🚇"},
+  {"name": "日本机票(往返)", "price": 3200, "icon": "✈️"}
+]
